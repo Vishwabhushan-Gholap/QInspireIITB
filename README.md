@@ -13,6 +13,6 @@ V. S. Gholap, H. S. Dhar and S. Santra, *submitted to Quantum Science and Techno
 | `III_A_Diffusion_Equation` | Figs. 4, 5 |
 | `III_B_2D_Anharmonic_Oscillator` | Figs. 6, 7 |
 | `III_C_Random_potential_in_one_dimension` | Figs. 8, 9 |
-| `III_D_Error_in_MPOs` | Fig. 10, 11 |
+| `III_D_Error_in_MPOs` | Figs. 10, 11 |
 
 Each folder contains the data (`.xlsx`, `.csv`, `.jld2`) and the notebooks (`.ipynb`) used to produce the figures.
